@@ -133,6 +133,7 @@ GameObject:
   - component: {fileID: 234464037}
   - component: {fileID: 234464041}
   - component: {fileID: 234464042}
+  - component: {fileID: 234464043}
   m_Layer: 0
   m_Name: balloon_0
   m_TagString: Balloon
@@ -306,6 +307,28 @@ MonoBehaviour:
   step: 0.2
   maxSize: 2.8
   restartDelay: 0.5
+--- !u!95 &234464043
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 234464036}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9ef154c78511b4227977962ef58df239, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &374603768
 GameObject:
   m_ObjectHideFlags: 0
